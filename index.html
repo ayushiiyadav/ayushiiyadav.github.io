@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayushi Yadav | Software Developer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: #111827;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav h2 { color: #38bdf8; }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #38bdf8; }
+
+    section { padding: 75px 10%; }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      margin: 15px 0;
+    }
+
+    .hero h1 span { color: #38bdf8; }
+
+    .tagline {
+      color: #38bdf8;
+      font-size: 20px;
+    }
+
+    .description {
+      max-width: 650px;
+      color: #aab5c5;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #07111f;
+      padding: 11px 22px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-right: 10px;
+      margin-bottom: 10px;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    h2.section-title {
+      color: #38bdf8;
+      font-size: 30px;
+      margin-bottom: 25px;
+    }
+
+    .card {
+      background: #151f32;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      border: 1px solid #26364e;
+    }
+
+    .card h3 { color: #f1f5f9; margin-bottom: 8px; }
+
+    .card p { color: #aab5c5; }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skills span {
+      background: #172b42;
+      color: #7dd3fc;
+      border: 1px solid #28506d;
+      padding: 9px 16px;
+      border-radius: 20px;
+    }
+
+    .contact a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+      background: #111827;
+    }
+
+    @media(max-width: 600px) {
+      nav { padding: 15px 5%; }
+      nav a { margin-left: 8px; font-size: 12px; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <h2>Ayushi.</h2>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <p class="tagline">Hello, I'm</p>
+  <h1>Ayushi <span>Yadav</span></h1>
+  <h2>Software Developer | Flutter Developer</h2>
+
+  <p class="description">
+    Computer Science graduate passionate about software development,
+    mobile applications, and building practical technology solutions.
+    I enjoy learning new technologies and solving real-world problems
+    through code.
+  </p>
+
+  <div>
+    <a href="#projects" class="btn">View My Projects</a>
+    <a href="#contact" class="btn secondary">Contact Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="card">
+    <p>
+      I am a Computer Science graduate from Banasthali Vidyapith.
+      I completed a Mobile App Development Internship at the Centre
+      for Railway Information Systems (CRIS), Indian Railways, where
+      I worked with Flutter and Dart.
+
+      My experience includes developing responsive mobile interfaces,
+      integrating REST APIs, parsing JSON responses, and working on
+      frontend-backend integration.
+
+      I am passionate about software development and continuously
+      improving my technical skills.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Technical Skills</h2>
+  <div class="skills">
+    <span>C</span>
+    <span>C++</span>
+    <span>Java</span>
+    <span>Python</span>
+    <span>JavaScript</span>
+    <span>Dart</span>
+    <span>SQL</span>
+    <span>Flutter</span>
+    <span>React.js</span>
+    <span>Node.js</span>
+    <span>Express.js</span>
+    <span>MongoDB</span>
+    <span>MySQL</span>
+    <span>REST APIs</span>
+    <span>JSON Parsing</span>
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>OOP</span>
+    <span>DBMS</span>
+    <span>DSA</span>
+  </div>
+</section>
+
+<section id="experience">
+  <h2 class="section-title">Experience</h2>
+  <div class="card">
+    <h3>Mobile App Development Intern</h3>
+    <p>Centre for Railway Information Systems (CRIS) | July 2025 – November 2025</p>
+    <p>
+      • Developed mobile application UI using Flutter and Dart.<br>
+      • Integrated REST APIs and handled JSON responses.<br>
+      • Worked on freight and parcel-related application modules.<br>
+      • Improved responsive UI components and fixed interface issues.<br>
+      • Collaborated with team members on application development.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">My Projects</h2>
+
+  <div class="card">
+    <h3>Progress Path Portal</h3>
+    <p>
+      An academic project designed to support students, teachers,
+      and administrators through dedicated modules.
+      Worked on frontend, backend, and database-related concepts.
+    </p>
+    <p><strong>Technologies:</strong> JavaScript, Web Development, Database Concepts</p>
+  </div>
+
+  <div class="card">
+    <h3>Tense Detector</h3>
+    <p>
+      A Python-based Natural Language Processing project
+      that identifies grammatical tenses in text.
+    </p>
+    <p><strong>Technologies:</strong> Python, NLP, AI</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <div class="card">
+    <p>Email: <a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+    <p>GitHub: <a href="YOUR_GITHUB_URL" target="_blank">Visit GitHub</a></p>
+    <p>LinkedIn: <a href="YOUR_LINKEDIN_URL" target="_blank">Visit LinkedIn</a></p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Ayushi Yadav | Built with HTML & CSS
+</footer>
+
+</body>
+</html>
